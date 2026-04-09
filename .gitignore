@@ -1,0 +1,12 @@
+*.zip
+*.apk
+*.wgt
+
+APP/.hbuilderx/
+APP/unpackage/
+
+HT32F52352_LQFP64/project/MDK_ARMv5/.vscode/
+HT32F52352_LQFP64/project/MDK_ARMv5/JLinkLog.txt
+HT32F52352_LQFP64/project/MDK_ARMv5/project.uvoptx
+HT32F52352_LQFP64/project/MDK_ARMv5/project.uvguix.*
+HT32F52352_LQFP64/project/MDK_ARMv5/HT32/52352/

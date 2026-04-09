@@ -1,0 +1,2537 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlsInfo>
+  <summary>
+    <version>1.20</version>
+    <core>M0+</core>
+    <mcu>HT32F52352</mcu>
+    <package>LQFP64</package>
+  </summary>
+  <Tools>
+    <UARTIAP>false</UARTIAP>
+    <USBIAP>false</USBIAP>
+    <EmulateEEPROM>false</EmulateEEPROM>
+    <EmulateI2C>false</EmulateI2C>
+  </Tools>
+  <AFIO>
+    <index0>1</index0>
+    <index1>1</index1>
+    <index2>1</index2>
+    <index3>1</index3>
+    <index4>1</index4>
+    <index5>1</index5>
+    <index6>1</index6>
+    <index7>1</index7>
+    <index8>1</index8>
+    <index9>1</index9>
+    <index10>1</index10>
+    <index11>1</index11>
+    <index12>1</index12>
+    <index13>1</index13>
+    <index14>1</index14>
+    <index15>1</index15>
+    <index16>1</index16>
+    <index17>1</index17>
+    <index18>1</index18>
+    <index19>1</index19>
+    <index20>1</index20>
+    <index21>1</index21>
+    <index22>1</index22>
+    <index23>1</index23>
+    <index24>1</index24>
+    <index25>1</index25>
+    <index26>1</index26>
+    <index27>1</index27>
+    <index28>1</index28>
+    <index29>1</index29>
+    <index30>1</index30>
+    <index31>1</index31>
+    <index32>1</index32>
+    <index33>1</index33>
+    <index34>1</index34>
+    <index35>1</index35>
+    <index36>1</index36>
+    <index37>1</index37>
+    <index38>1</index38>
+    <index39>1</index39>
+    <index40>1</index40>
+    <index41>1</index41>
+    <index42>1</index42>
+    <index43>1</index43>
+    <index44>1</index44>
+    <index45>1</index45>
+    <index46>1</index46>
+    <index47>1</index47>
+    <index48>1</index48>
+    <index49>1</index49>
+    <index50>1</index50>
+    <index51>1</index51>
+    <index52>1</index52>
+    <index53>1</index53>
+    <index54>1</index54>
+    <index55>1</index55>
+    <index56>1</index56>
+    <index57>1</index57>
+    <index58>1</index58>
+    <index59>1</index59>
+    <index60>1</index60>
+    <index61>1</index61>
+    <index62>1</index62>
+    <index63>1</index63>
+    <index64>1</index64>
+    <index65>1</index65>
+  </AFIO>
+  <GPIO>
+    <row0>
+      <column0>1</column0>
+      <column1>PA0</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row0>
+    <row1>
+      <column0>2</column0>
+      <column1>PA1</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row1>
+    <row2>
+      <column0>3</column0>
+      <column1>PA2</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row2>
+    <row3>
+      <column0>4</column0>
+      <column1>PA3</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row3>
+    <row4>
+      <column0>5</column0>
+      <column1>PA4</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row4>
+    <row5>
+      <column0>6</column0>
+      <column1>PA5</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row5>
+    <row6>
+      <column0>7</column0>
+      <column1>PA6</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row6>
+    <row7>
+      <column0>8</column0>
+      <column1>PA7</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row7>
+    <row8>
+      <column0>9</column0>
+      <column1>VDD_4</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row8>
+    <row9>
+      <column0>10</column0>
+      <column1>VSS_4</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row9>
+    <row10>
+      <column0>11</column0>
+      <column1>PC4</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row10>
+    <row11>
+      <column0>12</column0>
+      <column1>PC5</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row11>
+    <row12>
+      <column0>13</column0>
+      <column1>PC8</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row12>
+    <row13>
+      <column0>14</column0>
+      <column1>PC9</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row13>
+    <row14>
+      <column0>15</column0>
+      <column1>PC6</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row14>
+    <row15>
+      <column0>15</column0>
+      <column1>USBDM</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row15>
+    <row16>
+      <column0>16</column0>
+      <column1>USBDP</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row16>
+    <row17>
+      <column0>16</column0>
+      <column1>PC7</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row17>
+    <row18>
+      <column0>17</column0>
+      <column1>CLDO</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row18>
+    <row19>
+      <column0>18</column0>
+      <column1>VDD_1</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row19>
+    <row20>
+      <column0>19</column0>
+      <column1>VSS_1</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row20>
+    <row21>
+      <column0>20</column0>
+      <column1>nRST</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row21>
+    <row22>
+      <column0>21</column0>
+      <column1>VBAT</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row22>
+    <row23>
+      <column0>22</column0>
+      <column1>PB10</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row23>
+    <row24>
+      <column0>23</column0>
+      <column1>PB11</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row24>
+    <row25>
+      <column0>24</column0>
+      <column1>PB12</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row25>
+    <row26>
+      <column0>25</column0>
+      <column1>PD0</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row26>
+    <row27>
+      <column0>26</column0>
+      <column1>PB13</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row27>
+    <row28>
+      <column0>27</column0>
+      <column1>PB14</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row28>
+    <row29>
+      <column0>28</column0>
+      <column1>PB15</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row29>
+    <row30>
+      <column0>29</column0>
+      <column1>PC0</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row30>
+    <row31>
+      <column0>30</column0>
+      <column1>PC10</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row31>
+    <row32>
+      <column0>31</column0>
+      <column1>PC11</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row32>
+    <row33>
+      <column0>32</column0>
+      <column1>PC12</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row33>
+    <row34>
+      <column0>33</column0>
+      <column1>PC13</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row34>
+    <row35>
+      <column0>34</column0>
+      <column1>PA8</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row35>
+    <row36>
+      <column0>35</column0>
+      <column1>PA9</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row36>
+    <row37>
+      <column0>36</column0>
+      <column1>PA10</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row37>
+    <row38>
+      <column0>37</column0>
+      <column1>PA11</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row38>
+    <row39>
+      <column0>38</column0>
+      <column1>PA12</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row39>
+    <row40>
+      <column0>39</column0>
+      <column1>PA13</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row40>
+    <row41>
+      <column0>40</column0>
+      <column1>PA14</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row41>
+    <row42>
+      <column0>41</column0>
+      <column1>PA15</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row42>
+    <row43>
+      <column0>42</column0>
+      <column1>VDD_2</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row43>
+    <row44>
+      <column0>43</column0>
+      <column1>VSS_2</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row44>
+    <row45>
+      <column0>44</column0>
+      <column1>PB0</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row45>
+    <row46>
+      <column0>45</column0>
+      <column1>PB1</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row46>
+    <row47>
+      <column0>46</column0>
+      <column1>PD1</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row47>
+    <row48>
+      <column0>47</column0>
+      <column1>PD2</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row48>
+    <row49>
+      <column0>48</column0>
+      <column1>PD3</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row49>
+    <row50>
+      <column0>49</column0>
+      <column1>PB2</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row50>
+    <row51>
+      <column0>50</column0>
+      <column1>PB3</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row51>
+    <row52>
+      <column0>51</column0>
+      <column1>PB4</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row52>
+    <row53>
+      <column0>52</column0>
+      <column1>PB5</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row53>
+    <row54>
+      <column0>53</column0>
+      <column1>PC14</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row54>
+    <row55>
+      <column0>54</column0>
+      <column1>PC15</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row55>
+    <row56>
+      <column0>55</column0>
+      <column1>VDD_3</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row56>
+    <row57>
+      <column0>56</column0>
+      <column1>VSS_3</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row57>
+    <row58>
+      <column0>57</column0>
+      <column1>PC1</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row58>
+    <row59>
+      <column0>58</column0>
+      <column1>PC2</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row59>
+    <row60>
+      <column0>59</column0>
+      <column1>PC3</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row60>
+    <row61>
+      <column0>60</column0>
+      <column1>PB6</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row61>
+    <row62>
+      <column0>61</column0>
+      <column1>PB7</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row62>
+    <row63>
+      <column0>62</column0>
+      <column1>PB8</column1>
+      <column2>Input</column2>
+      <column3>Disable</column3>
+      <column4>NoPull</column4>
+      <column5>Low</column5>
+      <column6>Disable</column6>
+      <column7>4mA</column7>
+      <column8></column8>
+    </row63>
+    <row64>
+      <column0>63</column0>
+      <column1>VDDA</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row64>
+    <row65>
+      <column0>64</column0>
+      <column1>VSSA</column1>
+      <column2></column2>
+      <column3></column3>
+      <column4></column4>
+      <column5></column5>
+      <column6></column6>
+      <column7></column7>
+      <column8></column8>
+    </row65>
+  </GPIO>
+  <EXTI>
+    <row0>
+      <column0>1</column0>
+      <column1>EXTI0</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row0>
+    <row1>
+      <column0>2</column0>
+      <column1>EXTI1</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row1>
+    <row2>
+      <column0>3</column0>
+      <column1>EXTI2</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row2>
+    <row3>
+      <column0>4</column0>
+      <column1>EXTI3</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row3>
+    <row4>
+      <column0>5</column0>
+      <column1>EXTI4</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row4>
+    <row5>
+      <column0>6</column0>
+      <column1>EXTI5</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row5>
+    <row6>
+      <column0>7</column0>
+      <column1>EXTI6</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row6>
+    <row7>
+      <column0>8</column0>
+      <column1>EXTI7</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row7>
+    <row8>
+      <column0>9</column0>
+      <column1>EXTI8</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row8>
+    <row9>
+      <column0>10</column0>
+      <column1>EXTI9</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row9>
+    <row10>
+      <column0>11</column0>
+      <column1>EXTI10</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row10>
+    <row11>
+      <column0>12</column0>
+      <column1>EXTI11</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row11>
+    <row12>
+      <column0>13</column0>
+      <column1>EXTI12</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row12>
+    <row13>
+      <column0>14</column0>
+      <column1>EXTI13</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row13>
+    <row14>
+      <column0>15</column0>
+      <column1>EXTI14</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row14>
+    <row15>
+      <column0>16</column0>
+      <column1>EXTI15</column1>
+      <column2></column2>
+      <column3>Interrupt</column3>
+      <column4>POSITIVE_EDGE</column4>
+      <column5>0</column5>
+      <column6>HIGH_LEVEL</column6>
+    </row15>
+  </EXTI>
+  <tabPageClock>
+    <control name="labelHSIMhz">
+      <enable>true</enable>
+    </control>
+    <control name="checkBoxUSBPLLEN">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxPLLEN">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxLSEEN">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxHSEEN">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="comboBoxPLLNO2">
+      <enable>true</enable>
+      <value>1</value>
+    </control>
+    <control name="comboBoxPLLNF2">
+      <enable>true</enable>
+      <value>4</value>
+    </control>
+    <control name="labelPLLNO2Err">
+      <enable>true</enable>
+    </control>
+    <control name="labelPLLNF2Err">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxUSBPLL">
+      <enable>false</enable>
+      <value>8M_48M</value>
+    </control>
+    <control name="comboBoxUSBPrescaler">
+      <enable>true</enable>
+      <value>1</value>
+    </control>
+    <control name="comboBoxAHBPrescaler">
+      <enable>true</enable>
+      <value>1</value>
+    </control>
+    <control name="labelUSBMhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelRTCKhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelUSBPrescaler">
+      <enable>true</enable>
+    </control>
+    <control name="labelAHBPrescaler">
+      <enable>true</enable>
+    </control>
+    <control name="labelHSEMhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelLSEhz">
+      <enable>false</enable>
+    </control>
+    <control name="labelWDTKhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelAPBMhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelHCLKMhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelFCLKMhz">
+      <enable>true</enable>
+    </control>
+    <control name="labelSTCLKMhz">
+      <enable>true</enable>
+    </control>
+    <control name="textBoxUSBMhz">
+      <enable>true</enable>
+      <value>48</value>
+    </control>
+    <control name="textBoxRTCKhz">
+      <enable>true</enable>
+      <value>32</value>
+    </control>
+    <control name="textBoxWDTKhz">
+      <enable>true</enable>
+      <value>32</value>
+    </control>
+    <control name="textBoxAPBMhz">
+      <enable>true</enable>
+      <value>48</value>
+    </control>
+    <control name="textBoxHCLKMhz">
+      <enable>true</enable>
+      <value>48</value>
+    </control>
+    <control name="textBoxFCLKMhz">
+      <enable>true</enable>
+      <value>48</value>
+    </control>
+    <control name="textBoxSTCLKMhz">
+      <enable>true</enable>
+      <value>6</value>
+    </control>
+    <control name="textBoxHSEMhz">
+      <enable>true</enable>
+      <value>12</value>
+    </control>
+    <control name="labelPLLNO2">
+      <enable>true</enable>
+    </control>
+    <control name="labelPLLNF2">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxRTCSRC">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonRTCSRC2">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="radioButtonRTCSRC1">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxWDTSRC">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonWDTSRC2">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="radioButtonWDTSRC1">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxUSBSRC">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonUSBSRC2">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonUSBSRC1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxUSBPLLSRC">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonUSBPLLSRC2">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="radioButtonUSBPLLSRC1">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxPLLSRC">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonPLLSRC2">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="radioButtonPLLSRC1">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxCKSRC">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonCKSRC5">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonCKSRC4">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonCKSRC3">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonCKSRC2">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonCKSRC1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="pictureBoxClock">
+      <enable>true</enable>
+    </control>
+  </tabPageClock>
+  <tabPageMISC>
+    <control name="groupBoxPDMA">
+      <enable>true</enable>
+    </control>
+    <control name="labelPDMA5">
+      <enable>true</enable>
+    </control>
+    <control name="labelPDMA4">
+      <enable>true</enable>
+    </control>
+    <control name="labelPDMA3">
+      <enable>true</enable>
+    </control>
+    <control name="labelPDMA2">
+      <enable>true</enable>
+    </control>
+    <control name="labelPDMA1">
+      <enable>true</enable>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH0">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH0">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH0">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH0">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH0">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH0">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH0">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH1">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH1">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH1">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH1">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH1">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH1">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH1">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH2">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH2">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH2">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH2">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH2">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH2">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH2">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH3">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH3">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH3">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH3">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH3">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH3">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH3">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH4">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH4">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH4">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH4">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH4">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH4">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH4">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH5">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH5">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH5">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH5">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH5">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH5">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH5">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH6">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH6">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH6">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH6">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH6">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH6">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH6">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH7">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH7">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH7">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH7">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH7">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH7">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH7">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH8">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH8">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH8">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH8">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH8">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH8">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH8">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH9">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH9">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH9">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH9">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH9">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH9">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH9">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH10">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH10">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH10">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH10">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH10">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH10">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH10">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="PDMAForm">
+      <enable>true</enable>
+    </control>
+    <control name="groupBoxPDMACH11">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxPDMA1CH11">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="comboBoxPDMA2CH11">
+      <enable>false</enable>
+      <value>ADR_LIN_INC</value>
+    </control>
+    <control name="textBoxPDMA1CH11">
+      <enable>false</enable>
+      <value>32</value>
+    </control>
+    <control name="comboBoxPDMA3CH11">
+      <enable>false</enable>
+      <value>8BIT</value>
+    </control>
+    <control name="comboBoxPDMA4CH11">
+      <enable>false</enable>
+      <value>YES</value>
+    </control>
+    <control name="checkBoxPDMACH11">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxSleep">
+      <enable>true</enable>
+    </control>
+    <control name="checkBoxEnableSleep">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="comboBoxSleep">
+      <enable>false</enable>
+      <value>DeepSleep1</value>
+    </control>
+    <control name="groupBoxRand">
+      <enable>true</enable>
+    </control>
+    <control name="checkBoxRand">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxDIV">
+      <enable>true</enable>
+    </control>
+    <control name="checkBoxSWDIV">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxLVD">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxLVDlevel">
+      <enable>false</enable>
+      <value>LVDS_2V25</value>
+    </control>
+    <control name="labelLVDlevel">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxEnableBOR">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxEnableLVD">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxUSB">
+      <enable>true</enable>
+    </control>
+    <control name="checkBoxEnableUSB">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="comboBoxUSBClass">
+      <enable>false</enable>
+      <value>HID Vendor Class</value>
+    </control>
+    <control name="labelUSBClass">
+      <enable>false</enable>
+    </control>
+    <control name="groupBoxCRC">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxCRCMode">
+      <enable>false</enable>
+      <value>CRC-16</value>
+    </control>
+    <control name="labelCRCMode">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxCRCEnable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+  </tabPageMISC>
+  <tabPageBFTM>
+    <control name="groupBoxRTC">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxRTCPrescaler">
+      <enable>false</enable>
+      <value>RTC_RPRE_32768</value>
+    </control>
+    <control name="labelRTCPrescaler">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxRTCClockSource">
+      <enable>false</enable>
+      <value>LSI</value>
+    </control>
+    <control name="labelRTCClockSource">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxRTCInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxRTCCalendar">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxRTCEnable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxBFTM1">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxBFTM1CycleTime">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxBFTM1CycleTime">
+      <enable>false</enable>
+      <value>100</value>
+    </control>
+    <control name="labelBFTM1CycleTime2">
+      <enable>true</enable>
+    </control>
+    <control name="labelBFTM1CycleTime">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxBFTM1Int">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxBFTM1Enable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxTICK">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxTICKCycleTime">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxTICKCycleTime">
+      <enable>false</enable>
+      <value>1</value>
+    </control>
+    <control name="labelTICKCycleTime2">
+      <enable>true</enable>
+    </control>
+    <control name="labelTICKCycleTime">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxTICKInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxTICKEnable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxWDT">
+      <enable>true</enable>
+    </control>
+    <control name="labelWDTHaltMode">
+      <enable>false</enable>
+    </control>
+    <control name="labelWDTReload">
+      <enable>false</enable>
+    </control>
+    <control name="labelWDTPrescaler">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxWDTReset">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="comboBoxWDTHaltMode">
+      <enable>false</enable>
+      <value>Halt in Sleep &amp; DeepSleep1</value>
+    </control>
+    <control name="comboBoxWDTPrescaler">
+      <enable>false</enable>
+      <value>CK_WDT / 32</value>
+    </control>
+    <control name="textBoxWDTReload">
+      <enable>false</enable>
+      <value>2000</value>
+    </control>
+    <control name="checkBoxWDTEnable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxBFTM0">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxBFTM0CycleTime">
+      <enable>true</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxBFTM0CycleTime">
+      <enable>true</enable>
+      <value>1</value>
+    </control>
+    <control name="labelBFTM0CycleTime2">
+      <enable>true</enable>
+    </control>
+    <control name="labelBFTM0CycleTime">
+      <enable>true</enable>
+    </control>
+    <control name="checkBoxBFTM0Int">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxBFTM0Enable">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+  </tabPageBFTM>
+  <tabPageGPTM0>
+    <control name="GPTMForm">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonGPTMMode3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="labelGPTMNote2">
+      <enable>true</enable>
+    </control>
+    <control name="labelGPTMNote1">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonGPTMMode2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxGPTMMode1">
+      <enable>true</enable>
+    </control>
+    <control name="labelGPTMMode1Cycle2">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxGPTMMode1Cycle">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxGPTMMode1Cycle">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelGPTMMode1Cycle">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxGPTMMode1EnableInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxGPTMMode1Enable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonGPTMMode1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxGPTMMode2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Freq3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Freq2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res4">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res3">
+      <enable>false</enable>
+    </control>
+    <control name="trackBarGPTMMode2Res">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelGPTMMode2Duty3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res1">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty1">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty0">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent1">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty3">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Freq">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty2">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Precent0">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty1">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Hz">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty0">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="textBoxGPTMMode2Freq">
+      <enable>false</enable>
+      <value>1000</value>
+    </control>
+    <control name="labelGPTMMode2Res2">
+      <enable>false</enable>
+    </control>
+    <control name="groupBoxGPTMMode3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH2">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH1">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH0">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH3">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH2">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH1">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH0">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH3">
+      <enable>false</enable>
+      <value>TI3</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH2">
+      <enable>false</enable>
+      <value>TI2</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH1">
+      <enable>false</enable>
+      <value>TI1</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH0">
+      <enable>false</enable>
+      <value>TI0</value>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH1">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH0">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+  </tabPageGPTM0>
+  <tabPageGPTM1>
+    <control name="GPTMForm">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonGPTMMode3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="labelGPTMNote2">
+      <enable>true</enable>
+    </control>
+    <control name="labelGPTMNote1">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonGPTMMode2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxGPTMMode1">
+      <enable>true</enable>
+    </control>
+    <control name="labelGPTMMode1Cycle2">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxGPTMMode1Cycle">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxGPTMMode1Cycle">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelGPTMMode1Cycle">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxGPTMMode1EnableInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxGPTMMode1Enable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonGPTMMode1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxGPTMMode2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Freq3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Freq2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res4">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res3">
+      <enable>false</enable>
+    </control>
+    <control name="trackBarGPTMMode2Res">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelGPTMMode2Duty3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res1">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty1">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty0">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent1">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty3">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Freq">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty2">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Precent0">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty1">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Hz">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty0">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="textBoxGPTMMode2Freq">
+      <enable>false</enable>
+      <value>1000</value>
+    </control>
+    <control name="labelGPTMMode2Res2">
+      <enable>false</enable>
+    </control>
+    <control name="groupBoxGPTMMode3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH2">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH1">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH0">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH3">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH2">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH1">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH0">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH3">
+      <enable>false</enable>
+      <value>TI3</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH2">
+      <enable>false</enable>
+      <value>TI2</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH1">
+      <enable>false</enable>
+      <value>TI1</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH0">
+      <enable>false</enable>
+      <value>TI0</value>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH1">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH0">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+  </tabPageGPTM1>
+  <tabPageMCTM0>
+    <control name="GPTMForm">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonGPTMMode3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="labelGPTMNote2">
+      <enable>true</enable>
+    </control>
+    <control name="labelGPTMNote1">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonGPTMMode2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxGPTMMode1">
+      <enable>true</enable>
+    </control>
+    <control name="labelGPTMMode1Cycle2">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxGPTMMode1Cycle">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxGPTMMode1Cycle">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelGPTMMode1Cycle">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxGPTMMode1EnableInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxGPTMMode1Enable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonGPTMMode1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxGPTMMode2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Freq3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Freq2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res4">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res3">
+      <enable>false</enable>
+    </control>
+    <control name="trackBarGPTMMode2Res">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelGPTMMode2Duty3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Res1">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent3">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty1">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent2">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Duty0">
+      <enable>false</enable>
+    </control>
+    <control name="labelGPTMMode2Precent1">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty3">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Freq">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty2">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Precent0">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty1">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="labelGPTMMode2Hz">
+      <enable>false</enable>
+    </control>
+    <control name="textBoxGPTMMode2Duty0">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="textBoxGPTMMode2Freq">
+      <enable>false</enable>
+      <value>1000</value>
+    </control>
+    <control name="labelGPTMMode2Res2">
+      <enable>false</enable>
+    </control>
+    <control name="groupBoxGPTMMode3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH2">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH1">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxGPTMMode3CH0">
+      <enable>false</enable>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH3">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH2">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH1">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3ModeCH0">
+      <enable>false</enable>
+      <value>Capture Low Level</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH3">
+      <enable>false</enable>
+      <value>TI3</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH2">
+      <enable>false</enable>
+      <value>TI2</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH1">
+      <enable>false</enable>
+      <value>TI1</value>
+    </control>
+    <control name="comboBoxGPTMMode3SrcCH0">
+      <enable>false</enable>
+      <value>TI0</value>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH1">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="checkBoxGPTMMode3EnableCH0">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+  </tabPageMCTM0>
+  <tabPageSCTM0>
+    <control name="SCTMForm">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonSCTMMode3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="labelSCTMNote2">
+      <enable>true</enable>
+    </control>
+    <control name="labelSCTMNote1">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonSCTMMode2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxSCTMMode1">
+      <enable>true</enable>
+    </control>
+    <control name="labelSCTMMode1Cycle2">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxSCTMMode1Cycle">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxSCTMMode1Cycle">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelSCTMMode1Cycle">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxSCTMMode1EnableInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxSCTMMode1Enable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonSCTMMode1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxSCTMMode3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxSCTMCaptureCycle">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxSCTMCaptureHigh">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxSCTMCaptureLow">
+      <enable>false</enable>
+    </control>
+    <control name="radioButtonSCTMCaptureCycle">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonSCTMCaptureHigh">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonSCTMCaptureLow">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxSCTMMode2">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Freq3">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Duty">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Freq2">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Freq">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Res4">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Precent">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Res3">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Hz">
+      <enable>false</enable>
+    </control>
+    <control name="trackBarSCTMMode2Res">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="textBoxSCTMMode2Duty">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="textBoxSCTMMode2Freq">
+      <enable>false</enable>
+      <value>1000</value>
+    </control>
+    <control name="labelSCTMMode2Res1">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Res2">
+      <enable>false</enable>
+    </control>
+  </tabPageSCTM0>
+  <tabPageSCTM1>
+    <control name="SCTMForm">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonSCTMMode3">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="labelSCTMNote2">
+      <enable>true</enable>
+    </control>
+    <control name="labelSCTMNote1">
+      <enable>true</enable>
+    </control>
+    <control name="radioButtonSCTMMode2">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="groupBoxSCTMMode1">
+      <enable>true</enable>
+    </control>
+    <control name="labelSCTMMode1Cycle2">
+      <enable>true</enable>
+    </control>
+    <control name="comboBoxSCTMMode1Cycle">
+      <enable>false</enable>
+      <value>ms</value>
+    </control>
+    <control name="textBoxSCTMMode1Cycle">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="labelSCTMMode1Cycle">
+      <enable>false</enable>
+    </control>
+    <control name="checkBoxSCTMMode1EnableInt">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="checkBoxSCTMMode1Enable">
+      <enable>true</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonSCTMMode1">
+      <enable>true</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxSCTMMode3">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxSCTMCaptureCycle">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxSCTMCaptureHigh">
+      <enable>false</enable>
+    </control>
+    <control name="pictureBoxSCTMCaptureLow">
+      <enable>false</enable>
+    </control>
+    <control name="radioButtonSCTMCaptureCycle">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonSCTMCaptureHigh">
+      <enable>false</enable>
+      <check>false</check>
+    </control>
+    <control name="radioButtonSCTMCaptureLow">
+      <enable>false</enable>
+      <check>true</check>
+    </control>
+    <control name="groupBoxSCTMMode2">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Freq3">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Duty">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Freq2">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Freq">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Res4">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Precent">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Res3">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Hz">
+      <enable>false</enable>
+    </control>
+    <control name="trackBarSCTMMode2Res">
+      <enable>false</enable>
+      <value>10</value>
+    </control>
+    <control name="textBoxSCTMMode2Duty">
+      <enable>false</enable>
+      <value>50</value>
+    </control>
+    <control name="textBoxSCTMMode2Freq">
+      <enable>false</enable>
+      <value>1000</value>
+    </control>
+    <control name="labelSCTMMode2Res1">
+      <enable>false</enable>
+    </control>
+    <control name="labelSCTMMode2Res2">
+      <enable>false</enable>
+    </control>
+  </tabPageSCTM1>
+</ControlsInfo>
